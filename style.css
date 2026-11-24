@@ -22,7 +22,7 @@ svg{display:block}
 
 /* ---------- app container (plein écran, pas de cadre de téléphone) ---------- */
 html,body{position:fixed;inset:0;width:100%;overscroll-behavior:none;touch-action:manipulation}
-body{background:linear-gradient(#7ec8f0,#cfeefc)}
+html,body{background:#fff}
 .app{position:fixed;top:0;bottom:0;left:0;right:0;width:100%;max-width:520px;margin:0 auto;background:#9bd6f5;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media (min-width:560px){.app{box-shadow:0 0 0 1px rgba(28,20,16,.12),0 0 60px rgba(28,20,16,.28)}}
 textarea,input{-webkit-user-select:text;user-select:text}
@@ -35,7 +35,7 @@ textarea,input{-webkit-user-select:text;user-select:text}
 .scroll::-webkit-scrollbar{display:none}
 
 /* ---------- tab bar ---------- */
-#tabbar{position:absolute;left:0;right:0;bottom:0;height:var(--tab-h);background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;padding-bottom:var(--tabpad);z-index:20;backdrop-filter:blur(14px)}
+#tabbar{position:absolute;left:0;right:0;bottom:0;height:var(--tab-h);background:#fff;border-top:1px solid var(--line);display:flex;padding-bottom:var(--tabpad);z-index:20;backdrop-filter:blur(14px)}
 #tabbar.hide{display:none}
 .tab{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#9aa3b2;font-size:13px;font-weight:800;letter-spacing:.2px}
 .tab svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
