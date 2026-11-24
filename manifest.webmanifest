@@ -1,0 +1,14 @@
+{
+  "name": "Monke Reset",
+  "short_name": "Monke Reset",
+  "description": "Quit lust. Rebuild yourself. Streak tracker with an evolving monke.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#7ec8f0",
+  "theme_color": "#7ec8f0",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
