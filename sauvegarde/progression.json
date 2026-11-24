@@ -1,0 +1,16 @@
+{
+  "app": "monke-reset",
+  "version": 1,
+  "savedAt": 1795523268240,
+  "state": {
+    "started": true,
+    "firstStart": 1795464000000,
+    "streakStart": 1795464000000,
+    "relapses": [],
+    "history": [],
+    "why": "Je veux retrouver : concentration.",
+    "pledgeDay": "",
+    "lastRank": 0,
+    "reminder": false
+  }
+}
