@@ -26,7 +26,7 @@ body{background:linear-gradient(#7ec8f0,#cfeefc)}
 .app{position:fixed;top:0;bottom:0;left:0;right:0;width:100%;max-width:520px;margin:0 auto;background:#9bd6f5;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media (min-width:560px){.app{box-shadow:0 0 0 1px rgba(28,20,16,.12),0 0 60px rgba(28,20,16,.28)}}
 textarea,input{-webkit-user-select:text;user-select:text}
-:root{--sab:env(safe-area-inset-bottom,0px);--tabpad:calc(var(--sab) * .4);--tab-h:calc(58px + var(--tabpad))}
+:root{--sab:0px;--tabpad:0px;--tab-h:56px}
 .sheet{padding-bottom:calc(28px + var(--sab))}
 
 #screen{position:absolute;inset:0 0 var(--tab-h) 0;overflow:hidden;background:#fff}
