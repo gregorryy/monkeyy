@@ -1,16 +1,18 @@
 {
   "app": "monke-reset",
   "version": 1,
-  "savedAt": 1795808842112,
+  "savedAt": 1795894478449,
   "state": {
     "started": true,
     "firstStart": 1795464000000,
-    "streakStart": 1795808837572,
+    "streakStart": 1795894475927,
     "relapses": [
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-28"
     ],
     "history": [
-      344837572
+      344837572,
+      85638355
     ],
     "why": "Je veux retrouver : concentration.",
     "pledgeDay": "",
